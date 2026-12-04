@@ -1,0 +1,126 @@
+/* ==========================================================================
+   BeautyOfBeaches — Responsive Layout Rules (Desktop, Tablet, Mobile)
+   ========================================================================== */
+
+@media (max-width: 1120px) {
+  .primary-nav {
+    gap: 2px;
+  }
+
+  .nav-link-btn {
+    padding: 8px 9px;
+    font-size: 0.83rem;
+  }
+
+  .beaches-grid,
+  .ads-grid,
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .popular-strip-grid,
+  .sitemap-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-grid {
+    grid-template-columns: 1.4fr 1fr 1fr;
+  }
+}
+
+@media (max-width: 960px) {
+  .primary-nav {
+    display: none;
+  }
+
+  .mobile-menu-toggle {
+    display: inline-flex;
+  }
+
+  .hero-search-panel,
+  .search-toolbar {
+    grid-template-columns: 1fr;
+  }
+
+  .search-input-wrap {
+    border-right: none;
+    border-bottom: 1px solid var(--border-subtle);
+    padding: 4px 10px 8px;
+  }
+
+  .detail-hero-grid,
+  .detail-editorial-grid,
+  .inspiration-grid,
+  .two-col-editorial {
+    grid-template-columns: 1fr;
+  }
+
+  .mission-grid,
+  .team-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 720px) {
+  :root {
+    --header-height: 68px;
+    --ticker-height: 44px;
+  }
+
+  .site-container {
+    padding: 0 18px;
+  }
+
+  .section-block {
+    padding: 56px 0;
+  }
+
+  .brand-sub {
+    display: none;
+  }
+
+  .visitor-label {
+    display: none;
+  }
+
+  .visitor-counter-pill {
+    padding: 6px 10px;
+  }
+
+  .hero-magazine {
+    padding: 54px 0 64px;
+    min-height: auto;
+  }
+
+  .hero-stats-strip {
+    gap: 20px;
+  }
+
+  .zones-showcase-grid,
+  .beaches-grid,
+  .popular-strip-grid,
+  .gallery-grid,
+  .ads-grid,
+  .sitemap-grid,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .inspiration-pillars,
+  .download-btn-row {
+    grid-template-columns: 1fr;
+  }
+
+  .ads-banner {
+    padding: 24px 20px;
+  }
+
+  .ticker-badge span.ticker-title-text {
+    display: none;
+  }
+
+  .lightbox-nav-btn {
+    width: 38px;
+    height: 38px;
+  }
+}

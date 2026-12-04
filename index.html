@@ -1,0 +1,1157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BeautyOfBeaches — Discover the World's Most Beautiful Shores</title>
+  <meta
+    name="description"
+    content="BeautyOfBeaches is an international beach discovery and coastal travel guide featuring world-famous shorelines across North, South, East, and West geographical zones."
+  />
+
+  <!-- Google Fonts: Playfair Display & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Bootstrap 5 (Grid & Utility Helpers) -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    crossorigin="anonymous"
+  />
+
+  <!-- Font Awesome Icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+
+  <!-- BeautyOfBeaches Stylesheets -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div id="view-loading-bar" class="view-loading-bar" aria-hidden="true"></div>
+
+  <!-- ======================================================================
+       HEADER & NAVIGATION
+       ====================================================================== -->
+  <header id="site-header" class="site-header">
+    <div class="site-container header-inner">
+      <!-- Custom Beach-Inspired Brand Logo -->
+      <a href="#home" class="brand-logo" data-route="home" aria-label="BeautyOfBeaches Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <circle cx="15.5" cy="7.5" r="3.2" fill="#d96b52" />
+            <path
+              d="M2.5 14.5C5.2 12.2 7.8 12.2 10.5 14.5C13.2 16.8 15.8 16.8 18.5 14.5C19.6 13.5 20.6 13.1 21.5 13.1"
+              stroke="#a9e5ea"
+              stroke-width="2"
+              stroke-linecap="round"
+            />
+            <path
+              d="M2.5 18.5C5.2 16.4 7.8 16.4 10.5 18.5C13.2 20.6 15.8 20.6 18.5 18.5C19.6 17.6 20.6 17.2 21.5 17.2"
+              stroke="#ffffff"
+              stroke-width="2"
+              stroke-linecap="round"
+            />
+          </svg>
+        </span>
+        <span class="brand-text-group">
+          <span class="brand-name">BeautyOfBeaches</span>
+          <span class="brand-sub">Coastal Travel Atlas</span>
+        </span>
+      </a>
+
+      <!-- Desktop Primary Navigation -->
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <button type="button" class="nav-link-btn is-active" data-route="home" data-nav-route="home">
+          Home
+        </button>
+        <button type="button" class="nav-link-btn" data-route="explore" data-nav-route="explore">
+          Explore Beaches
+        </button>
+
+        <div id="zones-dropdown-item" class="nav-item-dropdown">
+          <button
+            type="button"
+            id="zones-dropdown-trigger"
+            class="nav-link-btn"
+            data-nav-route="zones-menu"
+            aria-haspopup="true"
+            aria-expanded="false"
+          >
+            Zones <i class="fa-solid fa-chevron-down" style="font-size:0.7rem;" aria-hidden="true"></i>
+          </button>
+          <div class="zone-dropdown-menu" role="menu">
+            <a href="#zone/north" class="dropdown-zone-link" data-route="zone/north" data-zone-link="north" role="menuitem">
+              <span>North Zone</span>
+              <span class="dropdown-zone-tag">Atlantic &amp; Ionian</span>
+            </a>
+            <a href="#zone/south" class="dropdown-zone-link" data-route="zone/south" data-zone-link="south" role="menuitem">
+              <span>South Zone</span>
+              <span class="dropdown-zone-tag">Reefs &amp; Granite</span>
+            </a>
+            <a href="#zone/east" class="dropdown-zone-link" data-route="zone/east" data-zone-link="east" role="menuitem">
+              <span>East Zone</span>
+              <span class="dropdown-zone-tag">Asia-Pacific</span>
+            </a>
+            <a href="#zone/west" class="dropdown-zone-link" data-route="zone/west" data-zone-link="west" role="menuitem">
+              <span>West Zone</span>
+              <span class="dropdown-zone-tag">Pacific &amp; Caribbean</span>
+            </a>
+          </div>
+        </div>
+
+        <button type="button" class="nav-link-btn" data-route="gallery" data-nav-route="gallery">
+          Gallery
+        </button>
+        <button type="button" class="nav-link-btn" data-route="travel" data-nav-route="travel">
+          Travel Offers
+        </button>
+        <button type="button" class="nav-link-btn" data-route="about" data-nav-route="about">
+          About Us
+        </button>
+        <button type="button" class="nav-link-btn" data-route="feedback" data-nav-route="feedback">
+          Feedback
+        </button>
+        <button type="button" class="nav-link-btn" data-route="queries" data-nav-route="queries">
+          Queries
+        </button>
+        <button type="button" class="nav-link-btn" data-route="contact" data-nav-route="contact">
+          Contact
+        </button>
+      </nav>
+
+      <!-- Top-Right Visitor Counter & Mobile Toggle -->
+      <div class="header-right">
+        <div
+          class="visitor-counter-pill"
+          title="Demo session visitor counter persisted in localStorage for this browser"
+          aria-label="Browser demo visitor count"
+        >
+          <span class="visitor-dot" aria-hidden="true"></span>
+          <span class="visitor-label">Visitors</span>
+          <span id="visitor-count-value" class="visitor-value">14,821</span>
+        </div>
+
+        <button
+          type="button"
+          id="mobile-menu-toggle"
+          class="mobile-menu-toggle"
+          aria-label="Toggle mobile menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav-drawer"
+        >
+          <i class="fa-solid fa-bars" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <aside id="mobile-nav-drawer" class="mobile-nav-drawer" aria-hidden="true" aria-label="Mobile Navigation">
+    <div class="mobile-nav-list">
+      <a href="#home" class="mobile-nav-link" data-route="home" data-nav-route="home">
+        <span>Home</span><i class="fa-solid fa-chevron-right"></i>
+      </a>
+      <a href="#explore" class="mobile-nav-link" data-route="explore" data-nav-route="explore">
+        <span>Explore Beaches</span><i class="fa-solid fa-chevron-right"></i>
+      </a>
+      <div class="mobile-zone-group">
+        <a href="#zone/north" class="mobile-nav-link" data-route="zone/north" data-zone-link="north">North Zone</a>
+        <a href="#zone/south" class="mobile-nav-link" data-route="zone/south" data-zone-link="south">South Zone</a>
+        <a href="#zone/east" class="mobile-nav-link" data-route="zone/east" data-zone-link="east">East Zone</a>
+        <a href="#zone/west" class="mobile-nav-link" data-route="zone/west" data-zone-link="west">West Zone</a>
+      </div>
+      <a href="#gallery" class="mobile-nav-link" data-route="gallery" data-nav-route="gallery">
+        <span>Gallery</span><i class="fa-solid fa-chevron-right"></i>
+      </a>
+      <a href="#travel" class="mobile-nav-link" data-route="travel" data-nav-route="travel">
+        <span>Travel &amp; Advertisements</span><i class="fa-solid fa-chevron-right"></i>
+      </a>
+      <a href="#about" class="mobile-nav-link" data-route="about" data-nav-route="about">
+        <span>About Us</span><i class="fa-solid fa-chevron-right"></i>
+      </a>
+      <a href="#feedback" class="mobile-nav-link" data-route="feedback" data-nav-route="feedback">
+        <span>Feedback</span><i class="fa-solid fa-chevron-right"></i>
+      </a>
+      <a href="#queries" class="mobile-nav-link" data-route="queries" data-nav-route="queries">
+        <span>Queries</span><i class="fa-solid fa-chevron-right"></i>
+      </a>
+      <a href="#contact" class="mobile-nav-link" data-route="contact" data-nav-route="contact">
+        <span>Contact Us</span><i class="fa-solid fa-chevron-right"></i>
+      </a>
+      <a href="#sitemap" class="mobile-nav-link" data-route="sitemap" data-nav-route="sitemap">
+        <span>Site Map</span><i class="fa-solid fa-chevron-right"></i>
+      </a>
+    </div>
+  </aside>
+
+  <!-- ======================================================================
+       MAIN SPA CONTENT
+       ====================================================================== -->
+  <main id="main-content">
+    <!-- ==================== VIEW 1: HOME PAGE ==================== -->
+    <section id="view-home" class="spa-view is-active" aria-label="Home">
+      <!-- Magazine Cover Hero -->
+      <div class="hero-magazine">
+        <div class="hero-bg-media">
+          <img
+            id="hero-bg-image"
+            src=""
+            alt="Sunlit turquoise tropical lagoon and sandy coastline"
+          />
+        </div>
+        <div class="hero-overlay"></div>
+
+        <div class="site-container">
+          <div class="hero-content">
+            <div class="hero-issue-badge">
+              <span>International Coastal Edition</span>
+              <span>&bull;</span>
+              <span>North &bull; South &bull; East &bull; West</span>
+            </div>
+
+            <h1 class="hero-title">
+              Find Your Paradise. <em>Explore the World's Most Beautiful Beaches.</em>
+            </h1>
+
+            <p class="hero-description">
+              Discover the World's Most Beautiful Shores—from Iceland’s volcanic basalt sands and Greece’s
+              limestone coves to Seychelles granite lagoons, Okinawa reefs, and Bora Bora’s turquoise horizon.
+            </p>
+
+            <!-- Hero Search Bar -->
+            <form id="hero-search-form" class="hero-search-panel" role="search" aria-label="Search destinations">
+              <div class="search-input-wrap">
+                <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                <input
+                  id="hero-search-input"
+                  class="hero-search-input"
+                  type="search"
+                  placeholder="Search beach, country, or coastal style (e.g. Iceland, Tropical)…"
+                  aria-label="Beach or country search"
+                />
+              </div>
+
+              <div class="search-input-wrap" style="border-right:none;">
+                <i class="fa-regular fa-compass" aria-hidden="true"></i>
+                <select id="hero-zone-select" class="hero-search-select" aria-label="Filter by geographical zone">
+                  <option value="all">All Four Zones</option>
+                  <option value="north">North Zone</option>
+                  <option value="south">South Zone</option>
+                  <option value="east">East Zone</option>
+                  <option value="west">West Zone</option>
+                </select>
+              </div>
+
+              <button type="submit" class="btn-editorial btn-coral">
+                Search Shores
+              </button>
+            </form>
+
+            <div class="hero-cta-row">
+              <button type="button" class="btn-editorial btn-aqua" data-route="explore">
+                Explore Destinations <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </button>
+              <button type="button" class="btn-editorial btn-outline-light" data-route="gallery">
+                <i class="fa-regular fa-images" aria-hidden="true"></i> View Photo Gallery
+              </button>
+            </div>
+
+            <div class="hero-stats-strip">
+              <div class="hero-stat-item">
+                <strong>4 Zones</strong>
+                <span>Global Quadrants</span>
+              </div>
+              <div class="hero-stat-item">
+                <strong>12 Shores</strong>
+                <span>Curated Field Guides</span>
+              </div>
+              <div class="hero-stat-item">
+                <strong>PDF &amp; DOC</strong>
+                <span>Offline Travel Dossiers</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Featured Beach Destinations -->
+      <section class="section-block">
+        <div class="site-container">
+          <div class="section-header-row">
+            <div>
+              <span class="eyebrow">Editor's Selection</span>
+              <h2 class="section-heading">Featured Beach Destinations</h2>
+              <p class="section-lead">
+                Four signature coastal landmarks chosen for extraordinary geology, seasonal water clarity,
+                and unforgettable natural character.
+              </p>
+            </div>
+            <button type="button" class="btn-editorial btn-outline-ocean btn-sm" data-route="explore">
+              View All 12 Destinations <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </button>
+          </div>
+
+          <div id="home-featured-grid" class="beaches-grid"></div>
+        </div>
+      </section>
+
+      <!-- Four Geographical Zone Previews -->
+      <section class="section-block section-sand">
+        <div class="site-container">
+          <div class="section-header-row">
+            <div>
+              <span class="eyebrow">Explore By Zone</span>
+              <h2 class="section-heading">Four Coastal Quadrants of the Globe</h2>
+              <p class="section-lead">
+                Browse curated shorelines organized geographically across North, South, East, and West coastal zones.
+              </p>
+            </div>
+          </div>
+
+          <div id="home-zones-grid" class="zones-showcase-grid"></div>
+        </div>
+      </section>
+
+      <!-- Popular Destinations -->
+      <section class="section-block">
+        <div class="site-container">
+          <div class="section-header-row">
+            <div>
+              <span class="eyebrow">Reader Favorites</span>
+              <h2 class="section-heading">Popular Shores This Season</h2>
+              <p class="section-lead">
+                Frequently bookmarked shorelines with optimal seasonal windows and reef-safe travel advice.
+              </p>
+            </div>
+            <button type="button" class="btn-editorial btn-outline-ocean btn-sm" data-route="travel">
+              Travel Packages &amp; Offers
+            </button>
+          </div>
+
+          <div id="home-popular-grid" class="popular-strip-grid"></div>
+        </div>
+      </section>
+
+      <!-- Travel Inspiration Editorial Section -->
+      <section class="section-block section-ocean">
+        <div class="site-container">
+          <div class="inspiration-grid">
+            <div>
+              <span class="eyebrow" style="color:#a9e5ea;">Travel Inspiration &amp; Coastal Care</span>
+              <h2 class="section-heading">Travel Deeper, Tread Lighter Along Every Shore</h2>
+              <p class="section-lead">
+                Great beach travel goes beyond postcards. Understanding local tidal windows, reef ecology,
+                and shoulder-season rhythms unlocks quieter coves while protecting fragile marine habitats.
+              </p>
+
+              <div class="inspiration-pillars">
+                <div class="pillar-box">
+                  <h4>Seasonal Precision</h4>
+                  <p>Every guide notes dry-monsoon windows, tide shifts, and calm-water visibility months.</p>
+                </div>
+                <div class="pillar-box">
+                  <h4>Reef &amp; Shore Stewardship</h4>
+                  <p>Practical mineral-sunscreen guidance, protected park permits, and sneaker-wave safety.</p>
+                </div>
+                <div class="pillar-box">
+                  <h4>Portable Field Dossiers</h4>
+                  <p>Download any beach guide as an offline PDF or editable DOC before your coastal journey.</p>
+                </div>
+                <div class="pillar-box">
+                  <h4>Curated Zone Discovery</h4>
+                  <p>Compare Atlantic basalt cliffs, Indian Ocean granite bays, and South Pacific atolls.</p>
+                </div>
+              </div>
+
+              <div class="mt-4 d-flex flex-wrap gap-3">
+                <button type="button" class="btn-editorial btn-coral" data-route="about">
+                  Read Our Philosophy
+                </button>
+                <button type="button" class="btn-editorial btn-outline-light" data-route="sitemap">
+                  Browse Full Site Map
+                </button>
+              </div>
+            </div>
+
+            <div class="inspiration-visual">
+              <img
+                id="inspiration-feature-image"
+                src=""
+                alt="Palm-fringed turquoise coral lagoon shoreline"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- ==================== VIEW 2: EXPLORE & SEARCH ==================== -->
+    <section id="view-explore" class="spa-view" aria-label="Explore All Beaches">
+      <section class="section-block">
+        <div class="site-container">
+          <span class="eyebrow">Destination Directory</span>
+          <h1 class="section-heading">Explore World Beaches</h1>
+          <p class="section-lead mb-4">
+            Filter our curated international shoreline directory by beach name, country, geographical zone, or coastal category.
+          </p>
+
+          <div class="search-toolbar" role="search" aria-label="Filter beach destinations">
+            <div class="filter-field">
+              <label for="explore-search-input">Search Name or Country</label>
+              <input
+                id="explore-search-input"
+                type="search"
+                class="form-control-editorial"
+                placeholder="Type beach name, country, or region…"
+              />
+            </div>
+
+            <div class="filter-field">
+              <label for="explore-zone-select">Geographical Zone</label>
+              <select id="explore-zone-select" class="form-control-editorial">
+                <option value="all">All Zones</option>
+                <option value="north">North Zone</option>
+                <option value="south">South Zone</option>
+                <option value="east">East Zone</option>
+                <option value="west">West Zone</option>
+              </select>
+            </div>
+
+            <div class="filter-field">
+              <label for="explore-category-select">Category</label>
+              <select id="explore-category-select" class="form-control-editorial">
+                <option value="all">All Categories</option>
+                <option value="Tropical">Tropical</option>
+                <option value="Island">Island</option>
+                <option value="Sunset">Sunset</option>
+                <option value="Adventure">Adventure</option>
+                <option value="Coastal">Coastal</option>
+              </select>
+            </div>
+
+            <div>
+              <button type="button" id="explore-clear-btn" class="btn-editorial btn-outline-ocean btn-sm">
+                Clear
+              </button>
+            </div>
+          </div>
+
+          <div class="d-flex justify-content-between align-items-center mb-4">
+            <span id="explore-results-count" class="small fw-semibold text-muted">Showing 12 of 12 destinations</span>
+            <div class="d-flex gap-2 flex-wrap">
+              <button type="button" class="zone-pill-btn" data-route="zone/north">North</button>
+              <button type="button" class="zone-pill-btn" data-route="zone/south">South</button>
+              <button type="button" class="zone-pill-btn" data-route="zone/east">East</button>
+              <button type="button" class="zone-pill-btn" data-route="zone/west">West</button>
+            </div>
+          </div>
+
+          <div id="explore-results-grid" class="beaches-grid"></div>
+        </div>
+      </section>
+    </section>
+
+    <!-- ==================== VIEW 3: DEDICATED ZONE VIEW ==================== -->
+    <section id="view-zone" class="spa-view" aria-label="Zone Destinations">
+      <div id="zone-detail-container"></div>
+    </section>
+
+    <!-- ==================== VIEW 4: BEACH DETAIL VIEW ==================== -->
+    <section id="view-beach-detail" class="spa-view" aria-label="Beach Details">
+      <div id="beach-detail-container"></div>
+    </section>
+
+    <!-- ==================== VIEW 5: PHOTOGRAPHY GALLERY ==================== -->
+    <section id="view-gallery" class="spa-view" aria-label="Coastal Photography Gallery">
+      <section class="section-block">
+        <div class="site-container">
+          <span class="eyebrow">Visual Archive</span>
+          <h1 class="section-heading">Coastal Photography Gallery</h1>
+          <p class="section-lead mb-4">
+            Filter curated shoreline photography by mood and landscape style. Select any photograph to open the full lightbox viewer.
+          </p>
+
+          <div id="gallery-filter-buttons" class="gallery-filters" role="group" aria-label="Gallery category filters"></div>
+          <div id="gallery-grid" class="gallery-grid"></div>
+        </div>
+      </section>
+    </section>
+
+    <!-- ==================== VIEW 6: ABOUT US ==================== -->
+    <section id="view-about" class="spa-view" aria-label="About BeautyOfBeaches">
+      <section class="section-block">
+        <div class="site-container">
+          <div class="two-col-editorial">
+            <div>
+              <span class="eyebrow">About BeautyOfBeaches</span>
+              <h1 class="section-heading">Curating the World’s Shores with Geographic Integrity</h1>
+              <p class="section-lead mb-4">
+                BeautyOfBeaches is an independent coastal travel discovery platform built to help curious travelers
+                explore remarkable beaches across all four global zones—North, South, East, and West.
+              </p>
+              <p>
+                Rather than drowning travelers in generic top-ten lists, our editorial team pairs verified seasonal
+                climate windows, local geology notes, safety advisories, and downloadable field guides so every trip
+                is thoughtfully prepared.
+              </p>
+            </div>
+
+            <div class="editorial-card" style="background-color:var(--sand-warm);">
+              <h2 style="font-size:1.5rem;margin-bottom:12px;">Why BeautyOfBeaches Exists</h2>
+              <p class="mb-3">
+                Coastal ecosystems are among Earth’s most delicate landscapes. Whether visiting recovering coral bays
+                in Thailand, puffin-lined basalt cliffs in Iceland, or marine parks in Brazil, informed visitors make
+                better stewards.
+              </p>
+              <p class="mb-0">
+                Our goal is straightforward: connect travelers with authentic coastal knowledge while promoting
+                reef-safe, low-impact exploration.
+              </p>
+            </div>
+          </div>
+
+          <div class="mission-grid">
+            <article class="editorial-card">
+              <span class="eyebrow">Mission</span>
+              <h3 style="font-size:1.3rem;">Accessible Global Shore Discovery</h3>
+              <p class="mb-0 text-muted">
+                Organize iconic and lesser-known beaches into intuitive geographical zones with practical seasonal,
+                safety, and itinerary context.
+              </p>
+            </article>
+
+            <article class="editorial-card">
+              <span class="eyebrow">Vision</span>
+              <h3 style="font-size:1.3rem;">Every Shore Respected &amp; Preserved</h3>
+              <p class="mb-0 text-muted">
+                Foster a global travel culture where coastal beauty is experienced responsibly—leaving zero trace on
+                reefs, dunes, and wildlife sanctuaries.
+              </p>
+            </article>
+
+            <article class="editorial-card">
+              <span class="eyebrow">Responsible Tourism</span>
+              <h3 style="font-size:1.3rem;">Reef-Safe &amp; Park-Compliant</h3>
+              <p class="mb-0 text-muted">
+                Every dossier highlights marine park entry rules, seasonal closures, tide awareness, and eco-certified
+                local excursions.
+              </p>
+            </article>
+          </div>
+
+          <div class="mt-5">
+            <span class="eyebrow">Editorial Collective</span>
+            <h2 class="section-heading" style="font-size:1.9rem;">Meet the Coastal Curators</h2>
+            <div class="team-grid">
+              <div class="team-card">
+                <span class="team-role">Coastal Cartographer &amp; Editor</span>
+                <h4 class="mt-2 mb-2">Amara Vance</h4>
+                <p class="small text-muted mb-0">
+                  Specializes in North Atlantic and Mediterranean coastal geology, seasonal swell patterns, and cliffside trails.
+                </p>
+              </div>
+              <div class="team-card">
+                <span class="team-role">Marine Conservation Researcher</span>
+                <h4 class="mt-2 mb-2">Dr. Kenji Morita</h4>
+                <p class="small text-muted mb-0">
+                  Advises on Indo-Pacific coral reef etiquette, Okinawan lagoon biodiversity, and national park protections.
+                </p>
+              </div>
+              <div class="team-card">
+                <span class="team-role">Travel Experience Architect</span>
+                <h4 class="mt-2 mb-2">Sofia Delgado</h4>
+                <p class="small text-muted mb-0">
+                  Curates Southern Hemisphere &amp; Caribbean itineraries, ferry transfers, and offline field dossiers.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- ==================== VIEW 7: CONTACT US ==================== -->
+    <section id="view-contact" class="spa-view" aria-label="Contact Us">
+      <section class="section-block">
+        <div class="site-container">
+          <span class="eyebrow">Get In Touch</span>
+          <h1 class="section-heading">Contact BeautyOfBeaches</h1>
+          <p class="section-lead mb-5">
+            Reach our editorial desk for destination updates, travel partnership inquiries, or general platform correspondence.
+          </p>
+
+          <div class="two-col-editorial">
+            <div class="editorial-card">
+              <h2 style="font-size:1.55rem;margin-bottom:8px;">Organization Directory</h2>
+              <p class="small text-muted">
+                Official sample contact details for this platform template—easily replaceable for production deployment.
+              </p>
+
+              <div class="contact-detail-list">
+                <div class="contact-detail-item">
+                  <div class="contact-icon-box" aria-hidden="true">
+                    <i class="fa-regular fa-envelope"></i>
+                  </div>
+                  <div>
+                    <strong>Editorial &amp; Travel Email</strong>
+                    <div class="small text-muted">concierge@beautyofbeaches.example</div>
+                  </div>
+                </div>
+
+                <div class="contact-detail-item">
+                  <div class="contact-icon-box" aria-hidden="true">
+                    <i class="fa-solid fa-location-dot"></i>
+                  </div>
+                  <div>
+                    <strong>Coastal Desk Address</strong>
+                    <div class="small text-muted">Suite 408, Marina Horizon Pavilions, Lisbon 1100-148 (Sample Office)</div>
+                  </div>
+                </div>
+
+                <div class="contact-detail-item">
+                  <div class="contact-icon-box" aria-hidden="true">
+                    <i class="fa-solid fa-phone"></i>
+                  </div>
+                  <div>
+                    <strong>Telephone Support</strong>
+                    <div class="small text-muted">+1 (555) 014-8890 &bull; Mon–Fri, 09:00–17:30 UTC (Sample Number)</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="sample-notice">
+                <strong>Note:</strong> The contact details above are clearly marked sample organization placeholders.
+                Form submissions validate client-side and confirm locally without external email transmission.
+              </div>
+            </div>
+
+            <div class="editorial-card">
+              <h2 style="font-size:1.55rem;margin-bottom:14px;">Send Us a Message</h2>
+              <div id="contact-form-status" class="form-status-banner" role="alert"></div>
+
+              <form id="contact-form" novalidate>
+                <div class="form-group">
+                  <label for="contact-name">Full Name</label>
+                  <input id="contact-name" type="text" class="form-control-editorial" placeholder="Your full name" required />
+                  <span id="contact-name-error" class="field-error"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-email">Email Address</label>
+                  <input id="contact-email" type="email" class="form-control-editorial" placeholder="you@example.com" required />
+                  <span id="contact-email-error" class="field-error"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-subject">Subject</label>
+                  <input id="contact-subject" type="text" class="form-control-editorial" placeholder="Destination update or inquiry" required />
+                  <span id="contact-subject-error" class="field-error"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-message">Message</label>
+                  <textarea id="contact-message" rows="4" class="form-control-editorial" placeholder="Write your message here…" required></textarea>
+                  <span id="contact-message-error" class="field-error"></span>
+                </div>
+
+                <button type="submit" class="btn-editorial btn-primary-ocean w-100">
+                  Send Message <i class="fa-regular fa-paper-plane" aria-hidden="true"></i>
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- ==================== VIEW 8: FEEDBACK ==================== -->
+    <section id="view-feedback" class="spa-view" aria-label="Visitor Feedback">
+      <section class="section-block">
+        <div class="site-container">
+          <span class="eyebrow">Community Impressions</span>
+          <h1 class="section-heading">Visitor Feedback &amp; Ratings</h1>
+          <p class="section-lead mb-5">
+            Rate your experience exploring BeautyOfBeaches. Verified submissions are stored in your browser via
+            <code>localStorage</code> and displayed immediately alongside reader highlights.
+          </p>
+
+          <div class="two-col-editorial">
+            <div class="editorial-card">
+              <h2 style="font-size:1.5rem;margin-bottom:14px;">Share Your Feedback</h2>
+              <div id="feedback-form-status" class="form-status-banner" role="alert"></div>
+
+              <form id="feedback-form" novalidate>
+                <div class="form-group">
+                  <label for="feedback-name">Visitor Name</label>
+                  <input id="feedback-name" type="text" class="form-control-editorial" placeholder="Enter your name" required />
+                  <span id="feedback-name-error" class="field-error"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="feedback-email">Email Address</label>
+                  <input id="feedback-email" type="email" class="form-control-editorial" placeholder="name@example.com" required />
+                  <span id="feedback-email-error" class="field-error"></span>
+                </div>
+
+                <div class="form-group">
+                  <label id="feedback-rating-label">Platform Rating</label>
+                  <input id="feedback-rating-value" type="hidden" value="0" />
+                  <div class="star-rating-group" role="radiogroup" aria-labelledby="feedback-rating-label">
+                    <button type="button" class="star-btn" data-rating="1" role="radio" aria-checked="false" aria-label="1 star">★</button>
+                    <button type="button" class="star-btn" data-rating="2" role="radio" aria-checked="false" aria-label="2 stars">★</button>
+                    <button type="button" class="star-btn" data-rating="3" role="radio" aria-checked="false" aria-label="3 stars">★</button>
+                    <button type="button" class="star-btn" data-rating="4" role="radio" aria-checked="false" aria-label="4 stars">★</button>
+                    <button type="button" class="star-btn" data-rating="5" role="radio" aria-checked="false" aria-label="5 stars">★</button>
+                  </div>
+                  <span id="feedback-rating-error" class="field-error"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="feedback-message">Feedback Message</label>
+                  <textarea id="feedback-message" rows="4" class="form-control-editorial" placeholder="What did you enjoy or what could we improve?" required></textarea>
+                  <span id="feedback-message-error" class="field-error"></span>
+                </div>
+
+                <button type="submit" class="btn-editorial btn-aqua w-100">
+                  Submit Feedback
+                </button>
+              </form>
+            </div>
+
+            <div class="editorial-card" style="background-color:var(--sand-warm);">
+              <h2 style="font-size:1.5rem;margin-bottom:6px;">Recent Visitor Reviews</h2>
+              <p class="small text-muted mb-3">Includes your browser-saved submissions and editorial reader highlights.</p>
+              <div id="feedback-entries-list" class="saved-entries-list"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- ==================== VIEW 9: SEPARATE QUERIES SECTION ==================== -->
+    <section id="view-queries" class="spa-view" aria-label="Visitor Travel Queries">
+      <section class="section-block">
+        <div class="site-container">
+          <span class="eyebrow">Traveler Helpdesk</span>
+          <h1 class="section-heading">General Visitor Queries</h1>
+          <p class="section-lead mb-5">
+            Have a question about tide seasons, marine park permits, or zone itineraries? Submit your travel query below
+            or review common shoreline answers.
+          </p>
+
+          <div class="two-col-editorial">
+            <div class="editorial-card">
+              <h2 style="font-size:1.5rem;margin-bottom:14px;">Ask a Destination Question</h2>
+              <div id="queries-form-status" class="form-status-banner" role="alert"></div>
+
+              <form id="queries-form" novalidate>
+                <div class="form-group">
+                  <label for="query-name">Your Name</label>
+                  <input id="query-name" type="text" class="form-control-editorial" placeholder="Full name" required />
+                  <span id="query-name-error" class="field-error"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="query-email">Email Address</label>
+                  <input id="query-email" type="email" class="form-control-editorial" placeholder="you@example.com" required />
+                  <span id="query-email-error" class="field-error"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="query-topic">Beach or Topic</label>
+                  <input id="query-topic" type="text" class="form-control-editorial" placeholder="e.g. Maya Bay park closure dates" required />
+                  <span id="query-topic-error" class="field-error"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="query-question">Your Question</label>
+                  <textarea id="query-question" rows="4" class="form-control-editorial" placeholder="Write your coastal travel question…" required></textarea>
+                  <span id="query-question-error" class="field-error"></span>
+                </div>
+
+                <button type="submit" class="btn-editorial btn-primary-ocean w-100">
+                  Submit Query
+                </button>
+              </form>
+            </div>
+
+            <div class="detail-sidebar-stack">
+              <div class="editorial-card" style="background-color:var(--sand-warm);">
+                <h2 style="font-size:1.4rem;margin-bottom:10px;">Your Submitted Questions</h2>
+                <div id="queries-entries-list" class="saved-entries-list"></div>
+              </div>
+
+              <div class="editorial-card">
+                <h3 style="font-size:1.25rem;margin-bottom:12px;">Frequently Asked Shore Questions</h3>
+                <div class="mb-3">
+                  <strong>Can I download beach guides for offline trips?</strong>
+                  <p class="small text-muted mb-0">
+                    Yes—open any Beach Detail page and choose <strong>Download PDF</strong> or <strong>Download DOC</strong>.
+                  </p>
+                </div>
+                <div class="mb-3">
+                  <strong>Does BeautyOfBeaches process flight or hotel bookings directly?</strong>
+                  <p class="small text-muted mb-0">
+                    No—we are an editorial discovery platform. Travel Offers present clearly labeled sample partner options and destination links.
+                  </p>
+                </div>
+                <div>
+                  <strong>How does the bottom ticker obtain location?</strong>
+                  <p class="small text-muted mb-0">
+                    Only when you explicitly click <em>Share Location</em> and approve your browser’s geolocation prompt.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- ==================== VIEW 10: TRAVEL & ADVERTISEMENTS ==================== -->
+    <section id="view-travel" class="spa-view" aria-label="Travel and Advertisements">
+      <section class="section-block">
+        <div class="site-container">
+          <span class="eyebrow">Sample Partner Showcase</span>
+          <h1 class="section-heading">Travel Transport &amp; Accommodation Offers</h1>
+          <p class="section-lead mb-4">
+            Illustrative coastal travel promotions spanning regional coach routes, domestic &amp; international flights,
+            curated island packages, and beachfront stays. All cards below are sample advertisements for demonstration;
+            no live payment or ticket booking is implied.
+          </p>
+
+          <div class="ads-banner">
+            <div>
+              <span class="eyebrow" style="color:#a9e5ea;">Featured Sample Banner</span>
+              <h2>Plan Multi-Zone Coastal Escapes</h2>
+              <p class="mb-0" style="color:rgba(255,255,255,0.85);max-width:600px;">
+                Explore destination dossiers first, download offline PDF or DOC guides, and contact our sample concierge
+                for customized route inquiries.
+              </p>
+            </div>
+            <button type="button" class="btn-editorial btn-coral" data-route="contact">
+              Send Travel Inquiry
+            </button>
+          </div>
+
+          <div class="ads-grid">
+            <article class="ad-promo-card">
+              <div>
+                <span class="ad-sponsored-tag">Sample Ad &bull; Bus Transportation</span>
+                <h3>Coastal Express Coach Routes</h3>
+                <p>
+                  Scenic highway coach connections serving Reykjavik–Vik (Reynisfjara), Carmel–Big Sur, and Athens–Killini Ferry ports.
+                </p>
+                <div class="ad-meta-price">Sample Reference: From $28 one-way regional pass</div>
+              </div>
+              <div class="d-flex flex-wrap gap-2">
+                <button type="button" class="btn-editorial btn-outline-ocean btn-sm" data-route="beach/reynisfjara">
+                  View Reynisfjara
+                </button>
+                <button type="button" class="btn-editorial btn-aqua btn-sm" data-route="contact">
+                  Inquire
+                </button>
+              </div>
+            </article>
+
+            <article class="ad-promo-card">
+              <div>
+                <span class="ad-sponsored-tag">Sample Ad &bull; Domestic Flights</span>
+                <h3>Island Hopper Domestic Air</h3>
+                <p>
+                  Short regional hops linking Tokyo/Naha to Miyako Airport (Yonaha Maehama), Manila to Caticlan (Boracay), and Brisbane to Hamilton Island.
+                </p>
+                <div class="ad-meta-price">Sample Reference: From $89 domestic leg</div>
+              </div>
+              <div class="d-flex flex-wrap gap-2">
+                <button type="button" class="btn-editorial btn-outline-ocean btn-sm" data-route="beach/yonaha-maehama">
+                  View Yonaha Maehama
+                </button>
+                <button type="button" class="btn-editorial btn-aqua btn-sm" data-route="contact">
+                  Inquire
+                </button>
+              </div>
+            </article>
+
+            <article class="ad-promo-card">
+              <div>
+                <span class="ad-sponsored-tag">Sample Ad &bull; International Flights</span>
+                <h3>Transoceanic Horizon Fares</h3>
+                <p>
+                  Long-haul international connections to Providenciales (PLS), Mahé Seychelles (SEZ), Keflavik (KEF), and Tahiti (PPT).
+                </p>
+                <div class="ad-meta-price">Sample Reference: Seasonal round-trip from $640</div>
+              </div>
+              <div class="d-flex flex-wrap gap-2">
+                <button type="button" class="btn-editorial btn-outline-ocean btn-sm" data-route="beach/grace-bay">
+                  View Grace Bay
+                </button>
+                <button type="button" class="btn-editorial btn-aqua btn-sm" data-route="contact">
+                  Inquire
+                </button>
+              </div>
+            </article>
+
+            <article class="ad-promo-card">
+              <div>
+                <span class="ad-sponsored-tag">Sample Ad &bull; Travel Packages</span>
+                <h3>Whitsundays &amp; Reef 5-Day Sail</h3>
+                <p>
+                  Guided catamaran itinerary pairing Whitehaven Beach silica walks with Great Barrier Reef outer snorkeling stops.
+                </p>
+                <div class="ad-meta-price">Sample Reference: 5 Days / 4 Nights from $1,190</div>
+              </div>
+              <div class="d-flex flex-wrap gap-2">
+                <button type="button" class="btn-editorial btn-outline-ocean btn-sm" data-route="beach/whitehaven-beach">
+                  View Whitehaven
+                </button>
+                <button type="button" class="btn-editorial btn-aqua btn-sm" data-route="contact">
+                  Inquire
+                </button>
+              </div>
+            </article>
+
+            <article class="ad-promo-card">
+              <div>
+                <span class="ad-sponsored-tag">Sample Ad &bull; Hotel &amp; Resort Stay</span>
+                <h3>La Digue Eco-Boutique Villas</h3>
+                <p>
+                  Shaded beachfront bungalows steps from Anse Source d’Argent granite coves with complimentary island bicycles.
+                </p>
+                <div class="ad-meta-price">Sample Reference: From $245 / night (breakfast incl.)</div>
+              </div>
+              <div class="d-flex flex-wrap gap-2">
+                <button type="button" class="btn-editorial btn-outline-ocean btn-sm" data-route="beach/anse-source-dargent">
+                  View La Digue
+                </button>
+                <button type="button" class="btn-editorial btn-aqua btn-sm" data-route="contact">
+                  Inquire
+                </button>
+              </div>
+            </article>
+
+            <article class="ad-promo-card">
+              <div>
+                <span class="ad-sponsored-tag">Sample Ad &bull; Lagoon Resort</span>
+                <h3>Point Matira Lagoon Pavilion</h3>
+                <p>
+                  Overwater and garden suites overlooking Bora Bora’s southern coral reef with outrigger canoe access.
+                </p>
+                <div class="ad-meta-price">Sample Reference: From $390 / night</div>
+              </div>
+              <div class="d-flex flex-wrap gap-2">
+                <button type="button" class="btn-editorial btn-outline-ocean btn-sm" data-route="beach/matira-beach">
+                  View Matira Beach
+                </button>
+                <button type="button" class="btn-editorial btn-aqua btn-sm" data-route="contact">
+                  Inquire
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- ==================== VIEW 11: SITE MAP ==================== -->
+    <section id="view-sitemap" class="spa-view" aria-label="Site Map">
+      <section class="section-block">
+        <div class="site-container">
+          <span class="eyebrow">Directory &amp; Structure</span>
+          <h1 class="section-heading">Site Map</h1>
+          <p class="section-lead mb-5">
+            Direct clickable navigation to every primary view, geographical zone, and interactive service across BeautyOfBeaches.
+          </p>
+
+          <div class="sitemap-grid">
+            <div class="sitemap-group">
+              <h3>Main Discovery</h3>
+              <ul class="sitemap-links">
+                <li><a href="#home" data-route="home"><i class="fa-solid fa-house"></i> Home</a></li>
+                <li><a href="#explore" data-route="explore"><i class="fa-solid fa-compass"></i> Explore Beaches</a></li>
+                <li><a href="#gallery" data-route="gallery"><i class="fa-regular fa-images"></i> Gallery</a></li>
+                <li><a href="#travel" data-route="travel"><i class="fa-solid fa-plane-departure"></i> Travel &amp; Advertisements</a></li>
+              </ul>
+            </div>
+
+            <div class="sitemap-group">
+              <h3>Geographical Zones</h3>
+              <ul class="sitemap-links">
+                <li><a href="#zone/north" data-route="zone/north"><i class="fa-solid fa-location-arrow"></i> North Zone</a></li>
+                <li><a href="#zone/south" data-route="zone/south"><i class="fa-solid fa-location-arrow"></i> South Zone</a></li>
+                <li><a href="#zone/east" data-route="zone/east"><i class="fa-solid fa-location-arrow"></i> East Zone</a></li>
+                <li><a href="#zone/west" data-route="zone/west"><i class="fa-solid fa-location-arrow"></i> West Zone</a></li>
+              </ul>
+            </div>
+
+            <div class="sitemap-group">
+              <h3>Featured Dossiers</h3>
+              <ul class="sitemap-links">
+                <li><a href="#beach/reynisfjara" data-route="beach/reynisfjara">Reynisfjara (Iceland)</a></li>
+                <li><a href="#beach/whitehaven-beach" data-route="beach/whitehaven-beach">Whitehaven Beach (Australia)</a></li>
+                <li><a href="#beach/maya-bay" data-route="beach/maya-bay">Maya Bay (Thailand)</a></li>
+                <li><a href="#beach/grace-bay" data-route="beach/grace-bay">Grace Bay (Turks &amp; Caicos)</a></li>
+              </ul>
+            </div>
+
+            <div class="sitemap-group">
+              <h3>Platform &amp; Support</h3>
+              <ul class="sitemap-links">
+                <li><a href="#about" data-route="about"><i class="fa-solid fa-circle-info"></i> About Us</a></li>
+                <li><a href="#feedback" data-route="feedback"><i class="fa-regular fa-star"></i> Feedback</a></li>
+                <li><a href="#queries" data-route="queries"><i class="fa-regular fa-circle-question"></i> Queries</a></li>
+                <li><a href="#contact" data-route="contact"><i class="fa-regular fa-envelope"></i> Contact Us</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       FOOTER
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="site-container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand-name">BeautyOfBeaches</div>
+          <p class="small" style="max-width:340px;color:rgba(252,251,248,0.75);">
+            Discover the World's Most Beautiful Shores. A curated international coastal discovery platform celebrating
+            geography, seasonal clarity, and responsible shore stewardship.
+          </p>
+        </div>
+
+        <div>
+          <div class="footer-heading">Explore Zones</div>
+          <ul class="footer-nav-list">
+            <li><a href="#zone/north" data-route="zone/north">North Zone</a></li>
+            <li><a href="#zone/south" data-route="zone/south">South Zone</a></li>
+            <li><a href="#zone/east" data-route="zone/east">East Zone</a></li>
+            <li><a href="#zone/west" data-route="zone/west">West Zone</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-heading">Platform</div>
+          <ul class="footer-nav-list">
+            <li><a href="#home" data-route="home">Home</a></li>
+            <li><a href="#explore" data-route="explore">Explore Beaches</a></li>
+            <li><a href="#gallery" data-route="gallery">Gallery</a></li>
+            <li><a href="#travel" data-route="travel">Travel &amp; Offers</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-heading">Connect</div>
+          <ul class="footer-nav-list">
+            <li><a href="#about" data-route="about">About Us</a></li>
+            <li><a href="#feedback" data-route="feedback">Feedback</a></li>
+            <li><a href="#queries" data-route="queries">Queries</a></li>
+            <li><a href="#contact" data-route="contact">Contact Us</a></li>
+            <li><a href="#sitemap" data-route="sitemap">Site Map</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 BeautyOfBeaches. Editorial Coastal Discovery Platform.</span>
+        <span>Demo visitor count &amp; reviews stored locally in your browser.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       GALLERY LIGHTBOX MODAL
+       ====================================================================== -->
+  <div id="gallery-lightbox" class="lightbox-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Image Lightbox">
+    <div class="lightbox-frame">
+      <button type="button" id="lightbox-close-btn" class="lightbox-close-btn" aria-label="Close lightbox">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+
+      <div class="lightbox-image-wrap">
+        <button type="button" id="lightbox-prev-btn" class="lightbox-nav-btn lightbox-prev" aria-label="Previous image">
+          <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+        </button>
+        <img id="lightbox-img" src="" alt="" />
+        <button type="button" id="lightbox-next-btn" class="lightbox-nav-btn lightbox-next" aria-label="Next image">
+          <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+        </button>
+      </div>
+
+      <div class="lightbox-caption-bar">
+        <div>
+          <h4 id="lightbox-title">Beach Title</h4>
+          <p id="lightbox-caption">Caption</p>
+        </div>
+        <span id="lightbox-counter" class="lightbox-counter">1 / 14</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       GEOLOCATION EXPLANATION MODAL
+       ====================================================================== -->
+  <div id="geo-permission-modal" class="geo-permission-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="geo-modal-title">
+    <div class="geo-modal-card">
+      <span class="eyebrow">Location Preference</span>
+      <h3 id="geo-modal-title" style="font-size:1.35rem;margin-bottom:10px;">Display Your City in the Live Ticker?</h3>
+      <p class="small text-muted mb-2">
+        With your permission, BeautyOfBeaches uses your browser’s HTML5 Geolocation API to read your approximate
+        coordinates and translate them into a city/country name for the bottom ticker bar.
+      </p>
+      <p class="small text-muted mb-0">
+        Your coordinates are never sent to any BeautyOfBeaches server; if declined, the ticker displays
+        <em>"Location unavailable"</em>.
+      </p>
+      <div class="geo-modal-actions">
+        <button type="button" id="geo-cancel-btn" class="btn-editorial btn-outline-ocean btn-sm">No Thanks</button>
+        <button type="button" id="geo-allow-btn" class="btn-editorial btn-aqua btn-sm">Allow Location Prompt</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       FIXED BOTTOM LIVE DATE, TIME & LOCATION TICKER
+       ====================================================================== -->
+  <div id="live-ticker-bar" class="live-ticker-bar" role="region" aria-label="Live date, time, and location ticker">
+    <div class="ticker-controls">
+      <span class="ticker-badge">
+        <i class="fa-regular fa-clock" aria-hidden="true"></i>
+        <span class="ticker-title-text">Live Pulse</span>
+      </span>
+      <button type="button" id="ticker-location-btn" class="ticker-loc-btn">
+        Share Location
+      </button>
+    </div>
+
+    <div class="ticker-marquee-viewport">
+      <div id="ticker-marquee-track" class="ticker-marquee-track"></div>
+    </div>
+  </div>
+
+  <!-- Toast Banner -->
+  <div id="toast-banner" class="toast-banner" role="status" aria-live="polite"></div>
+
+  <!-- jsPDF UMD Library for Client-Side PDF Generation -->
+  <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js" crossorigin="anonymous"></script>
+
+  <!-- BeautyOfBeaches Modular ES6 App -->
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

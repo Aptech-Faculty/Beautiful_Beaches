@@ -1,13 +1,11 @@
 /**
  * BeautyOfBeaches — Geographical Zones & Curated Beach Destinations Dataset
- * All entries use geographically accurate facts, climate seasons, and verified photography.
+ * All entries use geographically accurate facts, climate seasons, and local high-res photography.
  */
 
 export const MEDIA_ASSETS = {
-  heroLagoon:
-    'https://commons.wikimedia.org/wiki/Special:FilePath/Bora-Bora_Lagoon_-_French_Polynesia.jpg?width=1400',
-  inspirationCoast:
-    'https://commons.wikimedia.org/wiki/Special:FilePath/481-Maldives.jpg?width=1200',
+  heroLagoon: 'assets/images/hero-lagoon.jpg',
+  inspirationCoast: 'assets/images/inspiration-coast.jpg',
   fallback: 'assets/images/fallback-coast.svg'
 };
 
@@ -17,8 +15,7 @@ export const ZONES = {
     name: 'North Zone',
     shortLabel: 'North',
     subtitle: 'Nordic Basalt Shores, Hebridean Sands & Northern Mediterranean Coves',
-    coverImage:
-      'https://commons.wikimedia.org/wiki/Special:FilePath/Praia_da_Marinha-Algarve-Portugal.jpg?width=1200',
+    coverImage: 'assets/images/zone-north.jpg',
     coverAlt: 'Dramatic northern coastal limestone cliffs meeting deep sapphire Atlantic waters',
     introduction:
       'Spanning the rugged latitudes of the North Atlantic and the sunlit northern rim of the Mediterranean, the North Zone pairs volcanic black-sand amphitheaters and tidal Scottish shell-sand flats with secluded Ionian limestone coves.',
@@ -29,8 +26,7 @@ export const ZONES = {
     name: 'South Zone',
     shortLabel: 'South',
     subtitle: 'Indian Ocean Granite Lagoons, Brazilian Marine Sanctuaries & Coral Silica Shores',
-    coverImage:
-      'https://commons.wikimedia.org/wiki/Special:FilePath/Anse_Lazio_beach_Praslin_Seychelles.jpg?width=1200',
+    coverImage: 'assets/images/zone-south.jpg',
     coverAlt: 'Turquoise Southern Hemisphere coral bay with sculpted coastal granite and palm shoreline',
     introduction:
       'Across the Southern Hemisphere, ancient granite archipelagos, protected Atlantic island bays, and Great Barrier Reef silica islands offer extraordinary marine biodiversity and untouched coastal geology.',
@@ -41,8 +37,7 @@ export const ZONES = {
     name: 'East Zone',
     shortLabel: 'East',
     subtitle: 'Andaman Limestone Karsts, Visayan Coral Strips & Ryukyu Reef Lagoons',
-    coverImage:
-      'https://commons.wikimedia.org/wiki/Special:FilePath/Railay,_Krabi,_Thailand.jpg?width=1200',
+    coverImage: 'assets/images/zone-east.jpg',
     coverAlt: 'Emerald limestone karst cliffs rising from calm Andaman Sea waters with white sand shoreline',
     introduction:
       'From southern Thailand’s cathedral-like limestone lagoons to the coral-sand stretches of the Philippines and Okinawa’s Miyako-blue reef waters, the East Zone celebrates warm tropical seas and vibrant island heritage.',
@@ -53,8 +48,7 @@ export const ZONES = {
     name: 'West Zone',
     shortLabel: 'West',
     subtitle: 'Turks & Caicos Barrier Reefs, Big Sur Sea Stacks & South Pacific Atolls',
-    coverImage:
-      'https://commons.wikimedia.org/wiki/Special:FilePath/Central_Californian_Coastline,_Big_Sur_-_May_2013.jpg?width=1200',
+    coverImage: 'assets/images/zone-west.jpg',
     coverAlt: 'Sweeping Big Sur Pacific coastline with turquoise swells and dramatic coastal headlands',
     introduction:
       'Stretching from Caribbean barrier-reef expanses to California’s wild Big Sur cliffs and French Polynesia’s volcanic lagoons, the West Zone blends serene reef-sheltered beaches with dramatic oceanic horizons.',
@@ -71,9 +65,8 @@ export const BEACHES = [
     region: 'Vik i Myrdal, South Coast',
     zone: 'north',
     category: 'Adventure',
-    image:
-      'https://commons.wikimedia.org/wiki/Special:FilePath/Reynisfjara_and_Reynisdrangar,_Iceland.jpg?width=1100',
-    imageAlt: 'Reynisfjara volcanic black sand beach and Reynisdrangar sea stacks in Vik, Iceland',
+    image: 'assets/images/beach-reynisfjara.jpg',
+    imageAlt: 'Reynisfjara volcanic black sand beach and coastal cliffs in Vik, Iceland',
     bestTime: 'June – August (Midnight Sun) & October – March (Aurora skies)',
     summary:
       'A dramatic volcanic shoreline of jet-black basalt pebbles, towering geometric sea cliffs, and offshore sea stacks sculpted by the North Atlantic.',
@@ -103,8 +96,7 @@ export const BEACHES = [
     region: 'Zakynthos, Ionian Islands',
     zone: 'north',
     category: 'Coastal',
-    image:
-      'https://commons.wikimedia.org/wiki/Special:FilePath/Navagio_beach_Zakynthos.jpg?width=1100',
+    image: 'assets/images/beach-navagio.jpg',
     imageAlt: 'Navagio Cove white limestone cliffs encircling glowing turquoise Ionian sea water in Zakynthos, Greece',
     bestTime: 'May – June & September – October',
     summary:
@@ -135,8 +127,7 @@ export const BEACHES = [
     region: 'Isle of Harris, Outer Hebrides',
     zone: 'north',
     category: 'Coastal',
-    image:
-      'https://commons.wikimedia.org/wiki/Special:FilePath/Luskentyre_Beach,_Lewis_and_Harris,_The_Outer_Hebrides,_Scotland_(2).jpg?width=1100',
+    image: 'assets/images/beach-luskentyre.jpg',
     imageAlt: 'Luskentyre Sands expansive tidal white shell sandbanks and emerald waters on the Isle of Harris, Scotland',
     bestTime: 'May – September',
     summary:
@@ -169,8 +160,7 @@ export const BEACHES = [
     region: 'Whitsunday Island, Queensland',
     zone: 'south',
     category: 'Island',
-    image:
-      'https://commons.wikimedia.org/wiki/Special:FilePath/Hill_Inlet_at_the_end_of_Whitehaven_Beach_in_the_Whitsundays.JPG?width=1100',
+    image: 'assets/images/beach-whitehaven.jpg',
     imageAlt: 'Whitehaven Beach dazzling pure white silica sand swirling with turquoise Hill Inlet tides in Australia',
     bestTime: 'May – November (Dry Coral Sea Season)',
     summary:
@@ -201,9 +191,8 @@ export const BEACHES = [
     region: 'La Digue Island',
     zone: 'south',
     category: 'Tropical',
-    image:
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Anse_Source_d%27Argent-La_Digue-Seychellen.jpg?width=1100",
-    imageAlt: "Anse Source d'Argent sculpted pink granite boulders and clear turquoise lagoon on La Digue, Seychelles",
+    image: 'assets/images/beach-anse-source.jpg',
+    imageAlt: "Anse Source d'Argent sculpted granite boulders and clear turquoise lagoon on La Digue, Seychelles",
     bestTime: 'April – May & October – November',
     summary:
       'World-famous pink-grey Precambrian granite boulders framing calm, reef-sheltered Indian Ocean lagoons on car-free La Digue.',
@@ -233,9 +222,8 @@ export const BEACHES = [
     region: 'Fernando de Noronha, Pernambuco',
     zone: 'south',
     category: 'Adventure',
-    image:
-      'https://commons.wikimedia.org/wiki/Special:FilePath/Baia_do_Sancho_Fernando_de_Noronha.JPG?width=1100',
-    imageAlt: 'Baia do Sancho crescent golden bay framed by lush Atlantic cliffs in Fernando de Noronha, Brazil',
+    image: 'assets/images/beach-baia-sancho.jpg',
+    imageAlt: 'Baia do Sancho crescent golden bay framed by lush Atlantic cliffs in Brazil',
     bestTime: 'August – November (Calm Diving Season)',
     summary:
       'A protected emerald-water Atlantic bay reached via stone staircases wedged inside volcanic cliff crevices.',
@@ -267,8 +255,7 @@ export const BEACHES = [
     region: 'Koh Phi Phi Leh, Krabi',
     zone: 'east',
     category: 'Tropical',
-    image:
-      'https://commons.wikimedia.org/wiki/Special:FilePath/Maya_Bay,_Koh_Phi_Phi,_Krabi,_Thailand.jpg?width=1100',
+    image: 'assets/images/beach-maya-bay.jpg',
     imageAlt: 'Maya Bay dramatic towering limestone cliffs surrounding calm emerald Andaman Sea water in Thailand',
     bestTime: 'November – April (Dry Andaman Season)',
     summary:
@@ -299,9 +286,8 @@ export const BEACHES = [
     region: 'Boracay Island, Aklan',
     zone: 'east',
     category: 'Sunset',
-    image:
-      'https://commons.wikimedia.org/wiki/Special:FilePath/Sunset_White_Sands_Beach_Boracay_Philippines.jpg?width=1100',
-    imageAlt: 'White Beach Boracay powdery white shore with calm Sulu Sea waters at golden sunset',
+    image: 'assets/images/beach-boracay.jpg',
+    imageAlt: 'White Beach Boracay powdery white shore with calm Sulu Sea waters in Philippines',
     bestTime: 'December – May (Amihan Dry Season)',
     summary:
       'Four kilometers of flour-fine coral sand where traditional paraw outrigger sails glide across glowing Sulu Sea sunsets.',
@@ -331,9 +317,8 @@ export const BEACHES = [
     region: 'Miyakojima, Okinawa',
     zone: 'east',
     category: 'Island',
-    image:
-      'https://commons.wikimedia.org/wiki/Special:FilePath/Yonahamaehama_Miyakojima_Okinawa_Japan05bs3s4592.jpg?width=1100',
-    imageAlt: 'Yonaha Maehama Beach luminous ivory sand and Miyako-blue coral reef waters in Okinawa, Japan',
+    image: 'assets/images/beach-yonaha.jpg',
+    imageAlt: 'Yonaha Maehama Beach luminous ivory sand and clear Miyako-blue coral reef waters in Okinawa, Japan',
     bestTime: 'April – October',
     summary:
       'Seven kilometers of luminous white Okinawan sand looking across vivid "Miyako-blue" coral shallows toward Kurima Island.',
@@ -365,8 +350,7 @@ export const BEACHES = [
     region: 'Providenciales',
     zone: 'west',
     category: 'Tropical',
-    image:
-      'https://commons.wikimedia.org/wiki/Special:FilePath/Grace_bay,_Turks_and_Caicos_(44250116614).jpg?width=1100',
+    image: 'assets/images/beach-grace-bay.jpg',
     imageAlt: 'Grace Bay Beach sweeping white Caribbean sand and calm crystal aquamarine barrier reef waters',
     bestTime: 'December – April (Warm Dry Season)',
     summary:
@@ -397,9 +381,8 @@ export const BEACHES = [
     region: 'Big Sur, California',
     zone: 'west',
     category: 'Sunset',
-    image:
-      'https://commons.wikimedia.org/wiki/Special:FilePath/Pfeiffer_Beach,_Big_Sur,_California,_United_States.jpg?width=1100',
-    imageAlt: 'Pfeiffer Beach Big Sur dramatic Keyhole Arch sea stack and Pacific surf in California',
+    image: 'assets/images/beach-pfeiffer.jpg',
+    imageAlt: 'Pfeiffer Beach Big Sur dramatic sea stack and Pacific surf in California',
     bestTime: 'September – November & December – January (Light Arch Window)',
     summary:
       'Wild Big Sur shoreline renowned for Keyhole Arch rock formations and rare ribbons of manganese-garnet purple sand.',
@@ -429,8 +412,7 @@ export const BEACHES = [
     region: 'Bora Bora, Society Islands',
     zone: 'west',
     category: 'Island',
-    image:
-      'https://commons.wikimedia.org/wiki/Special:FilePath/Matira_Beach,_Bora_Bora,_French_Polynesia.jpg?width=1100',
+    image: 'assets/images/beach-matira.jpg',
     imageAlt: 'Matira Beach Bora Bora tranquil South Pacific turquoise lagoon and sandy shore',
     bestTime: 'May – October (Dry Trade-Wind Season)',
     summary:
@@ -459,20 +441,18 @@ export const BEACHES = [
 export const EXTRA_GALLERY_ITEMS = [
   {
     id: 'gal-sunset-sail',
-    title: 'Grace Bay Twilight Horizon',
-    location: 'Providenciales, Turks & Caicos',
+    title: 'Tropical Horizon Sunset',
+    location: 'Indian Ocean Palms & Amber Sky',
     category: 'Sunset',
-    image:
-      'https://commons.wikimedia.org/wiki/Special:FilePath/Sunset_in_Grace_Bay,_Turks_and_Caicos_Islands.jpg?width=1100',
-    caption: 'Warm golden twilight settling over calm Caribbean waters along Grace Bay.'
+    image: 'assets/images/gallery-sunset-sail.jpg',
+    caption: 'Warm golden twilight settling behind silhouetted coastal palms and calm reef shallows.'
   },
   {
     id: 'gal-coral-reef',
     title: 'Living Coral Reef Sanctuary',
     location: 'Indo-Pacific Reef Ecosystem',
     category: 'Adventure',
-    image:
-      'https://commons.wikimedia.org/wiki/Special:FilePath/Colorful_underwater_landscape_of_a_coral_reef.jpg?width=1100',
+    image: 'assets/images/gallery-coral-reef.jpg',
     caption: 'Vibrant shallow reef formations thriving in sunlit tropical coastal waters.'
   }
 ];

@@ -1,34 +1,27 @@
 /* ==========================================================================
-   BeautyOfBeaches — Responsive Layout Rules (Desktop, Tablet, Mobile)
+   BeautyOfBeaches — Comprehensive Responsive Rules
+   Desktop (>1200px), Laptop/Tablet (<=1200px, <=1040px, <=960px),
+   Mobile (<=768px, <=576px, <=400px)
    ========================================================================== */
 
-@media (max-width: 1120px) {
-  .primary-nav {
-    gap: 2px;
+/* Large Tablets & Small Laptops */
+@media (max-width: 1200px) {
+  .site-container {
+    padding: 0 20px;
   }
 
   .nav-link-btn {
-    padding: 8px 9px;
-    font-size: 0.83rem;
+    padding: 7px 8px;
+    font-size: 0.82rem;
   }
 
-  .beaches-grid,
-  .ads-grid,
-  .gallery-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  .popular-strip-grid,
-  .sitemap-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  .footer-grid {
-    grid-template-columns: 1.4fr 1fr 1fr;
+  .brand-sub {
+    display: none;
   }
 }
 
-@media (max-width: 960px) {
+/* Switch to Mobile Drawer before Desktop Nav gets crowded */
+@media (max-width: 1040px) {
   .primary-nav {
     display: none;
   }
@@ -37,9 +30,27 @@
     display: inline-flex;
   }
 
+  .beaches-grid,
+  .ads-grid,
+  .gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .popular-strip-grid,
+  .sitemap-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Tablets & Small Screens */
+@media (max-width: 960px) {
   .hero-search-panel,
   .search-toolbar {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .search-input-wrap {
@@ -51,49 +62,41 @@
   .detail-hero-grid,
   .detail-editorial-grid,
   .inspiration-grid,
-  .two-col-editorial {
-    grid-template-columns: 1fr;
-  }
-
+  .two-col-editorial,
   .mission-grid,
   .team-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 
-@media (max-width: 720px) {
+/* Mobile Landscape & Large Phones */
+@media (max-width: 768px) {
   :root {
-    --header-height: 68px;
+    --header-height: 66px;
     --ticker-height: 44px;
   }
 
   .site-container {
-    padding: 0 18px;
+    padding: 0 16px;
   }
 
   .section-block {
-    padding: 56px 0;
+    padding: 48px 0;
   }
 
-  .brand-sub {
-    display: none;
-  }
-
-  .visitor-label {
-    display: none;
-  }
-
-  .visitor-counter-pill {
-    padding: 6px 10px;
+  .section-header-row {
+    margin-bottom: 28px;
   }
 
   .hero-magazine {
-    padding: 54px 0 64px;
+    padding: 44px 0 54px;
     min-height: auto;
   }
 
   .hero-stats-strip {
-    gap: 20px;
+    gap: 18px 24px;
+    margin-top: 28px;
+    padding-top: 18px;
   }
 
   .zones-showcase-grid,
@@ -103,24 +106,132 @@
   .ads-grid,
   .sitemap-grid,
   .footer-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .zone-preview-card {
+    min-height: 250px;
+  }
+
+  .zone-hero-banner {
+    min-height: 260px;
+    padding: 32px 0;
   }
 
   .inspiration-pillars,
   .download-btn-row {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .ads-banner {
-    padding: 24px 20px;
+    padding: 22px 18px;
+  }
+
+  .visitor-label {
+    display: none;
   }
 
   .ticker-badge span.ticker-title-text {
     display: none;
   }
+}
 
-  .lightbox-nav-btn {
+/* Small Phones (320px – 576px) */
+@media (max-width: 576px) {
+  .brand-name {
+    font-size: 1.08rem;
+  }
+
+  .brand-mark {
+    width: 34px;
+    height: 34px;
+  }
+
+  .visitor-counter-pill {
+    padding: 5px 9px;
+    font-size: 0.75rem;
+  }
+
+  .mobile-menu-toggle {
     width: 38px;
     height: 38px;
+  }
+
+  .hero-cta-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-cta-row .btn-editorial {
+    width: 100%;
+  }
+
+  .editorial-card,
+  .detail-prose-section,
+  .detail-summary-card,
+  .detail-info-panel,
+  .ad-promo-card,
+  .sitemap-group,
+  .team-card {
+    padding: 20px 16px;
+  }
+
+  .zone-preview-overlay {
+    padding: 20px 16px;
+  }
+
+  .detail-facts-list li {
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .detail-facts-list span {
+    text-align: left;
+  }
+
+  .mobile-zone-group {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .lightbox-nav-btn {
+    width: 36px;
+    height: 36px;
+  }
+
+  .lightbox-caption-bar {
+    padding: 14px 16px;
+  }
+
+  .live-ticker-bar {
+    font-size: 0.76rem;
+  }
+
+  .ticker-controls {
+    padding: 0 8px;
+    gap: 6px;
+  }
+
+  .ticker-loc-btn {
+    padding: 4px 8px;
+    font-size: 0.7rem;
+  }
+}
+
+/* Extra-Compact Phones (<= 380px) */
+@media (max-width: 380px) {
+  .site-container {
+    padding: 0 12px;
+  }
+
+  .brand-logo {
+    gap: 7px;
+  }
+
+  .brand-name {
+    font-size: 0.98rem;
+  }
+
+  .header-right {
+    gap: 6px;
   }
 }
